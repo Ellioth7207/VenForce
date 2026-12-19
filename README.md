@@ -121,8 +121,6 @@ The Tuner selects one of three fixed profiles using memory, I/O, and CPU pressur
 | Balanced | 60 | 15 | 10 | Default, same values as 14.0 |
 | Responsive | 40 | 12 | 6 | Sustained memory or I/O pressure |
 
-Rule-based limits always apply: battery temperature of 43 °C or higher, or battery at 15% or lower while not charging, forces Efficient. The Responsive profile is never used while the device is hot or idle.
-
 Gains depend on the device and are modest, because the Tuner only adjusts VM and I/O parameters.
 
 ## WebUI
@@ -269,7 +267,7 @@ This attribution must not be removed, hidden, or replaced.
 
 ## Link Policy
 
-Official links associated with VenForce (download, source, and release links) must not be changed, replaced, shortened, redirected, or hidden without prior written permission from [Telegram : @ellioth7207](https://github.com/ellioth7207). This applies to links in redistribution posts and repackaged copies of the module alike.
+Official links associated with VenForce (download, source, and release links) must not be changed, replaced, shortened, redirected, or hidden without prior written permission from [Telegram : @ellioth7207](https://t.me/ellioth7207). This applies to links in redistribution posts and repackaged copies of the module alike.
 
 ## Disclaimer
 
