@@ -4,13 +4,8 @@
 
 <div align="center">
 
-<a href="https://sfl.gl/h7s75"><img src="https://img.shields.io/badge/Download-TapHere-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download VenForce" height="45" style="border:2px solid #0A84FF;border-radius:8px;padding:2px;"></a>
-<a href="https://t.me/Vennec"><img src="https://img.shields.io/badge/Telegram-@VENNEC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Support Channel" height="45" style="border:2px solid #0A84FF;border-radius:8px;padding:2px;"></a>
-
-![Version](https://img.shields.io/badge/version-15.0-0A84FF?style=flat-square)
-![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Status](https://img.shields.io/badge/status-stable-34C759?style=flat-square)
-
+<a href="https://sfl.gl/2W2YxfXY"><img src="https://img.shields.io/badge/Download-TapHere-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download VenForce" height="45" style="border:2px solid #0A84FF;border-radius:8px;padding:2px;"></a>
+<a href="https://t.me/Vennec"><img 
 </div>
 
 <hr>
