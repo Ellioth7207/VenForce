@@ -1,33 +1,8 @@
 <div align="center">
-  <img src="https://i.postimg.cc/4xz59sqr/ven.png" alt="VenForce" width="100%">
-</div>
-
-<div align="center">
-
-<a href="https://sfl.gl/2W2YxfXY"><img src="https://img.shields.io/badge/Download-TapHere-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download VenForce" height="45" style="border:2px solid #0A84FF;border-radius:8px;padding:2px;"></a>
-<a href="https://t.me/Vennec">
+  <img src="" alt="VenForce" width="100%">
 </div>
 
 <hr>
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Highlights](#highlights)
-- [Module Information](#module-information)
-- [Compatibility](#compatibility)
-- [Root and Non-Root Support](#root-and-non-root-support)
-- [VenAI](#venai)
-- [WebUI](#webui)
-- [Configuration](#configuration)
-- [Installation](#installation)
-- [Safe Mode and Recovery](#safe-mode-and-recovery)
-- [Repository Structure](#repository-structure)
-- [Changelog](#changelog)
-- [Attribution and Redistribution Policy](#attribution-and-redistribution-policy)
-- [Link Policy](#link-policy)
-- [Disclaimer](#disclaimer)
-- [Credits](#credits)
 
 ## Overview
 
