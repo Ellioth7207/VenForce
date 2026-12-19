@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://sfl.gl/2W2YxfXY"><img src="https://img.shields.io/badge/Download-TapHere-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download VenForce" height="45" style="border:2px solid #0A84FF;border-radius:8px;padding:2px;"></a>
-<a href="https://t.me/Vennec"><img 
+<a href="https://t.me/Vennec">
 </div>
 
 <hr>
